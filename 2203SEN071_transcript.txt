@@ -1,0 +1,25 @@
+============================================================
+         OFFICIAL ACADEMIC TRANSCRIPT
+============================================================
+Student Name : Abdullahi Nasir
+Student ID   : 2203SEN071
+Department   : ComputerScience
+Date Issued  : 2026-06-06
+============================================================
+
+SEMESTER1
+------------------------------------------------------------
+Introduction to Computer Science CSC101                         Unit:3  Grade:A  Credit:15.0
+Calculus I MTH101                         Unit:4  Grade:A  Credit:20.0
+Technical Writing ENG101                         Unit:2  Grade:A  Credit:10.0
+General Physics PHY101                         Unit:3  Grade:B  Credit:12.0
+General Chemistry CHM101                         Unit:3  Grade:C  Credit:9.0
+Communication Skills GST101                         Unit:2  Grade:A  Credit:10.0
+------------------------------------------------------------
+Semester GPA: 4.47
+
+============================================================
+CUMULATIVE SUMMARY
+============================================================
+CGPA : 4.47 / 5.00
+============================================================
